@@ -48,6 +48,20 @@
     .bubble h2 { margin-top: 0; }
     .bubble label { display: block; margin: 8px 0; }
 
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      display: flex;
+      gap: 24px;
+      padding: 16px 24px;
+      background: var(--bg);
+      border-bottom: 1px solid var(--text);
+    }
+    nav a { color: var(--text); text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+
     main {
       min-height: 100vh;
       display: flex;
@@ -58,6 +72,12 @@
 </head>
 <body>
 
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  
   <div id="intro">
     <!-- Change logo.png to your logo's file name -->
     <img src="logo.png" alt="Hoodoo logo">
