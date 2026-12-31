@@ -10,6 +10,19 @@
       :root { color-scheme: dark; --bg: #181818; --text: #eeeeee; }
     }
 
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 80px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: var(--bg);
+    }
+    header img { max-height: 64px; }
+
     body {
       margin: 0;
       min-height: 100vh;
@@ -47,10 +60,11 @@
     }
     .bubble h2 { margin-top: 0; }
     .bubble label { display: block; margin: 8px 0; }
+    .bubble { top: 160px; }  /* was 80px: moves below the nav */
 
     nav {
       position: fixed;
-      top: 20;
+      top: 0;
       left: 0;
       right: 0;
       display: flex;
@@ -61,6 +75,7 @@
     }
     nav a { color: var(--text); text-decoration: none; }
     nav a:hover { text-decoration: underline; }
+    nav    { top: 80px; }   /* was 0: now sits under the logo */
 
     main {
       min-height: 100vh;
@@ -71,6 +86,10 @@
   </style>
 </head>
 <body>
+
+  <header>
+    <img src="logo.png" alt="Hoodoo logo">
+  </header>
 
   <nav>
     <a href="index.html">Home</a>
@@ -90,7 +109,6 @@
   </aside>
 
   <main>
-    <img src="logo.png" alt="Hoodoo logo">
     <h1>Hello</h1>
   </main>
 
